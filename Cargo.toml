@@ -2,5 +2,7 @@
 name = "hello"
 version = "0.1.0"
 edition = "2024"
+description = "Guided project from the Rust book to implement a web server"
+license = "MIT OR Apache-2.0"
 
 [dependencies]
